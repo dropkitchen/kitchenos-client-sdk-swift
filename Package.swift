@@ -13,8 +13,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "KitchenOS",
-      url: "https://github.com/dropkitchen/kitchenos-client-sdk-swift/releases/download/v3.0.1/KitchenOS.xcframework.zip",
-      checksum: "64d52637634ba76cfa266a87f41387a0a6377e73b6947f2abde33e9398884e8b"
+      url: "https://github.com/dropkitchen/kitchenos-client-sdk-swift/releases/download/v3.1.0/KitchenOS.xcframework.zip",
+      checksum: "e5a3751e6e4ab7d0e121e059561ea2ec11af4e5638ec68061f6fbc8dab06d935"
     )
   ]
 )
