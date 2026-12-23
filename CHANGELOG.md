@@ -5,6 +5,10 @@ Entries are appended automatically by the release pipeline in `dropkitchen/kitch
 
 <!-- releases below -->
 
+## v4.0.1 — 2026-12-23
+
+KitchenOS SDK 4.0.1. Artifact: `KitchenOS.xcframework.zip` (iOS device + simulator slices, dSYMs included).
+
 ## v4.0.0 — 2026-12-22
 
 KitchenOS SDK 4.0.0. Artifact: `KitchenOS.xcframework.zip` (iOS device + simulator slices, dSYMs included).
